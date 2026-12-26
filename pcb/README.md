@@ -2,11 +2,11 @@
 
 A two-layer KiCad 10 board that holds the DevEBox STM32H743VIT6 module ([STM32H7XX M](https://stm32-base.org/boards/STM32H743VIT6-STM32H7XX-M.html)), brings out all of its pins, and connects the TCD1304 sensor board.
 
-![The board in 3D](images/board.png)
+![The board in 3D](images/board.webp)
 
 | Front | Back |
 |---|---|
-| ![Front](images/front.png) | ![Back](images/back.png) |
+| ![Front](images/front.webp) | ![Back](images/back.webp) |
 
 ## Please read before ordering
 
